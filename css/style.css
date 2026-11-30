@@ -142,6 +142,7 @@ p{
     display: flex;
     align-items: center;
     max-height: 50vh;
+    scroll-margin-top: 200px;
 }
 .hero .conteudo{
     flex-wrap: wrap;
