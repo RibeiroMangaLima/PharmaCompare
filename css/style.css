@@ -141,8 +141,7 @@ p{
     color: var(--background-color);
     display: flex;
     align-items: center;
-    max-height: 50vh;
-    scroll-margin-top: 200px;
+    min-height: 50vh;
 }
 .hero .conteudo{
     flex-wrap: wrap;
